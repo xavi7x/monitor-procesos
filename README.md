@@ -4,6 +4,11 @@ App chica para la barra de menú del Mac. Muestra el uso de procesador y memoria
 consume con nombres que se entienden, deja detener un proceso con confirmación y explica con IA
 qué es cada uno y si es seguro cerrarlo.
 
+<p align="center">
+  <img src="Recursos/capturas/por-procesador.webp" width="400" alt="El menú del monitor ordenado por procesador, con la explicación de un proceso del sistema abierta">
+  <img src="Recursos/capturas/por-memoria.webp" width="400" alt="El menú del monitor ordenado por memoria, con las apps que más ocupan">
+</p>
+
 - Vive en la barra de menú, sin ventana ni ícono en el Dock.
 - No pide contraseña de administrador ni usa `sudo`.
 - No tiene dependencias: es Swift y SwiftUI, compilado con las herramientas de línea de comandos.
@@ -179,8 +184,8 @@ Swift y SwiftUI, compilado con `swiftc` (`compilar.sh`). Sin dependencias.
 - `Stopper.swift`: detener, con las comprobaciones antes de cada señal.
 - `Explainer.swift`: la explicación con IA (qué asistentes hay, qué se envía y cómo se pregunta).
 - `Model.swift`, `Views.swift`, `StatusItem.swift`: estado, menú e ícono.
-- `Recursos/`: el ícono de la app (`AppIcon.icns`). Para cambiarlo, edita `dibujar-icono.swift` y
-  corre `Recursos/hacer-icono.sh`.
+- `Recursos/`: el ícono de la app (`AppIcon.icns`) y las capturas de este documento. Para cambiar
+  el ícono, edita `dibujar-icono.swift` y corre `Recursos/hacer-icono.sh`.
 
 ## Licencia
 
