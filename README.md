@@ -5,8 +5,8 @@ consume con nombres que se entienden, deja detener un proceso con confirmación 
 qué es cada uno y si es seguro cerrarlo.
 
 <p align="center">
-  <img src="Recursos/capturas/por-procesador.webp" width="400" alt="El menú del monitor ordenado por procesador, con la explicación de un proceso del sistema abierta">
-  <img src="Recursos/capturas/por-memoria.webp" width="400" alt="El menú del monitor ordenado por memoria, con las apps que más ocupan">
+  <img src="Recursos/capturas/por-procesador.webp" width="48%" alt="El menú del monitor ordenado por procesador, con la explicación de un proceso del sistema abierta">
+  <img src="Recursos/capturas/por-memoria.webp" width="48%" alt="El menú del monitor ordenado por memoria, con las apps que más ocupan">
 </p>
 
 - Vive en la barra de menú, sin ventana ni ícono en el Dock.
